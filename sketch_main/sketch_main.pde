@@ -1,18 +1,27 @@
-class Vinyl {
-  float x, y; // position x, y of vinyl
-    Vinyl(float sx, float sy) {
-      x = sx;
-      y = sy;
-    }   
-    
-    void draw() {
-      fill(80);
-      strokeWeight(1);
-      ellipse(x, y, 80, 80);
-      ellipse(x,y, 60, 60);
-      ellipse(x, y, 40, 40);
-      ellipse(x,y, 20, 20);
-      ellipse(x,y, 5, 5);
+int vinylAmount = 100;
+int rows = 10;
+int columns = 10;
+Vinyl[] vinyls = new Vinyl[vinylAmount];
+
+void setup(){
+  size(800,800);
+ 
+  for (int row = 0; row < rows; row++){
+    for (int col = 0; col<columns; col++){
+      float cellWidth = (float) width/columns;
+      float cellHeight = (float) height/rows;
+      int index = row * 10 + col;
+      float x = cellWidth/2 + col * cellWidth;
+      float y = cellHeight/2 + row * cellHeight;
+      
+      vinyls[index] = new Vinyl(x,y);
     }
-    
+  }
+}
+
+void draw(){
+  background(250);
+  for (int i = 0; i < vinylAmount; i++){
+    vinyls[i].draw();
+  }  
 }
