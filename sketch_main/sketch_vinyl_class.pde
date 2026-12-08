@@ -14,6 +14,7 @@ class Vinyl {
   int rating;
   String emotionalResponse;
   String activity;
+  color labelColour;
 
   // morse code representations of the song and artist names
   String songMorse;
@@ -27,7 +28,6 @@ class Vinyl {
       x = sx;
       y = sy;
       angle = 0;
-      rotationSpeed = 0.02;
       instantId = sinstantId;
       song = ssong;
       artist = sartist;
@@ -37,9 +37,15 @@ class Vinyl {
       emotionalResponse = semotionalResponse;
       activity = sactivity; 
       
+      // determines the rotation speed based on the song rating
+      rotationSpeed = map(srating, 1, 10, 0.005, 0.05);
+      
       // converts the song and artist names into morse code
       songMorse = textToMorse(song);
       artistMorse = textToMorse(artist);
+      
+      // determines the label colour based on the emotional response
+      labelColour = emotionToColour(emotionalResponse);
     }
     // converts a supported character into its morse code version
     String letterToMorse(char letter) {
@@ -82,6 +88,23 @@ class Vinyl {
       }
       return units;  
     }
+    // assigns a colour to the emotional response
+    color emotionToColour(String emotion){
+      emotion = emotion.trim();
+      IntDict emotionColours = new IntDict();
+      emotionColours.set("Happy", color(255, 200, 48));
+      emotionColours.set("Sad", color(38, 108, 237));
+      emotionColours.set("Energetic", color(173, 16, 47));
+      emotionColours.set("Anxious", color(149, 91, 235));
+      emotionColours.set("Neutral", color(130, 139, 143));
+      emotionColours.set("Nostalgic", color(140, 98, 140));
+      emotionColours.set("Relaxed", color(95, 201, 100));
+      emotionColours.set("Tired", color(32, 77, 102));
+      if (emotionColours.hasKey(emotion)){
+        return emotionColours.get(emotion);
+      }
+      return color(0,0,0);
+    }
     // draws a morse code sequence as arcs around the circular groove
     void drawMorseGroove(String morse, float diameter) {
       int units = countMorseUnits(morse);
@@ -121,7 +144,10 @@ class Vinyl {
       ellipse(0, 0, 55, 55);
       ellipse(0,0, 40, 40);
       ellipse(0, 0, 30, 30);
-      ellipse(0, 0, 15, 15);
+      fill(labelColour);
+      ellipse(0, 0, 25, 25);
+      fill(0, 0, 0);
+      ellipse(0, 0, 4, 4);
       // draws the song and artist names as morse code on the grooves
       noFill();
       stroke(210);
