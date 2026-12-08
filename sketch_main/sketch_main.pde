@@ -4,6 +4,7 @@ int rows = 10;
 int columns = 10;
 Vinyl[] vinyls = new Vinyl[vinylAmount];
 
+// stores the listening observations imported from the csv file
 Table listeningObservations;
 
 void setup(){

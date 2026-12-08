@@ -14,6 +14,10 @@ class Vinyl {
   int rating;
   String emotionalResponse;
   String activity;
+
+  // morse code representations of the song and artist names
+  String songMorse;
+  String artistMorse;
   
     //Constructor, initialising the graphical and observation fields
     Vinyl(float sx, float sy, int sinstantId, String ssong, String sartist,
@@ -31,10 +35,77 @@ class Vinyl {
       time = stime;
       rating = srating;
       emotionalResponse = semotionalResponse;
-      activity = sactivity;   
-    }  
-
-    
+      activity = sactivity; 
+      
+      // converts the song and artist names into morse code
+      songMorse = textToMorse(song);
+      artistMorse = textToMorse(artist);
+    }
+    // converts a supported character into its morse code version
+    String letterToMorse(char letter) {
+      String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ,";
+      String[] morseCode = {".-", "-...", "-.-.", "-..", ".", "..-.", "--.",
+      "....", "..", ".---", "-.-", ".-..", "--", "-.", "---", ".--.", "--.-",
+      ".-.", "...", "-", "..-", "...-", ".--", "-..-", "-.--", "--..", "--..--"};
+      letter = Character.toUpperCase(letter);
+      int letter_index = alphabet.indexOf(letter);
+      if (letter_index!=-1){
+        return morseCode[letter_index];
+      } else {
+        return "";
+      }
+    }
+    // converts a string into morse code
+    String textToMorse(String text) {
+      String textMorse = "";
+      // converts each character into morse code with a space
+      for(int i = 0; i<text.length(); i++){
+        textMorse += letterToMorse(text.charAt(i)) + " ";
+      }
+      // removes leading and trailing whitespace
+      return textMorse.trim();
+    }
+    // calculates the total units needed to display that morse code sequence
+    int countMorseUnits(String morse){
+      int units = 0;
+      for(int i = 0; i<morse.length(); i++){
+        if(morse.charAt(i) == '.'){
+          // one unit for the dot and for spacing
+          units += 2;
+        } else if(morse.charAt(i) == '-'){
+          // three units for dash and spacing
+          units += 4;
+        } else {
+          // adds spacing between encoded characters
+          units += 2;
+        }
+      }
+      return units;  
+    }
+    // draws a morse code sequence as arcs around the circular groove
+    void drawMorseGroove(String morse, float diameter) {
+      int units = countMorseUnits(morse);
+      if(units == 0){
+        return;
+      }
+      // divides a full rotation into equal angular units
+      float unitAngle = TWO_PI / units;
+      // tracks the starting angle of next morse marking
+      float currentAngle = 0;
+      
+      for(int i = 0; i<morse.length(); i++){
+        if(morse.charAt(i) == '.'){
+          arc(0, 0, diameter, diameter, currentAngle, currentAngle + unitAngle);
+          currentAngle += 2 * unitAngle;
+        } else if(morse.charAt(i) == '-'){
+          arc(0, 0, diameter, diameter, currentAngle, currentAngle + 3 * unitAngle);
+          currentAngle += 4 * unitAngle;
+        } else {
+          currentAngle += 2 * unitAngle;
+        }
+      }
+    }
+    // draws the vinyl representing a listening observation
     void draw() {
       // saves the co-ordinate system and rotates around the centre of that vinyl
       pushMatrix();
@@ -43,17 +114,21 @@ class Vinyl {
       
       // draws the vinyl and its grooves
       fill(80);
+      stroke(0);
       strokeWeight(1);
       
-      ellipse(0, 0, 50, 50);
-      ellipse(0, 0, 40, 40);
-      ellipse(0,0, 30, 30);
-      ellipse(0, 0, 20, 20);
-      ellipse(0, 0, 10, 10);
-      // temporary bold grooves to show rotation and will be replaced by morse code
+      ellipse(0, 0, 70, 70);
+      ellipse(0, 0, 55, 55);
+      ellipse(0,0, 40, 40);
+      ellipse(0, 0, 30, 30);
+      ellipse(0, 0, 15, 15);
+      // draws the song and artist names as morse code on the grooves
       noFill();
-      strokeWeight(3);
-      arc(0,0,40,40,0,radians(60));
+      stroke(210);
+      strokeWeight(2.5);
+      strokeCap(SQUARE);
+      drawMorseGroove(songMorse, 55);
+      drawMorseGroove(artistMorse, 40);
       // resets the co-ordinate system
       popMatrix();
       // increases the rotation angle for the next frame

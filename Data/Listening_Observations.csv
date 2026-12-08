@@ -1,0 +1,101 @@
+﻿instantId,song,artist,date,time,rating,emotionalResponse,activity
+1,Saoco,"Daddy Yankee, Wisin",01/11/2026,11:57,9,Energetic,Brushing teeth
+2,Frou-frou Foxes in Midsummer Fires,Cocteau Twins,01/11/2026,15:47,7,Relaxed,Travelling
+3,Ring A Bell,Death Grips,01/11/2026,23:14,8,Happy,Travelling
+4,Centuries Of Damn,Death Grips,01/11/2026,23:27,8,Relaxed,Showering
+5,BB Poison,Death Grips,01/11/2026,23:41,8,Energetic,Showering
+6,I've Seen Footage,Death Grips,01/11/2026,23:45,10,Energetic,Showering
+7,Xerces,Deftones,02/11/2026,07:36,5,Anxious,Brushing teeth
+8,Two Heavens,Death Grips,02/11/2026,08:23,7,Anxious,Travelling
+9,Spikes,Death Grips,02/11/2026,09:07,8,Anxious,Travelling
+10,Whammy,Death Grips,02/11/2026,09:31,7,Anxious,Travelling
+11,Eh,Death Grips,02/11/2026,13:17,6,Anxious,Studying
+12,Death Grips Is Online,Death Grips,02/11/2026,13:23,7,Anxious,Studying
+13,Hot Head,Death Grips,02/11/2026,13:28,5,Anxious,Studying
+14,Lying Has To Stop,Soft Hair,02/11/2026,14:44,7,Anxious,Studying
+15,Aute Cuture,Rosalía ,02/11/2026,14:47,8,Energetic,Studying
+16,Di Mi Nombre - Cap.8: Éxtasis,Rosalía ,02/11/2026,14:50,9,Energetic,Walking
+17,La Fama - Live en el Palau Sant Jordi,Rosalía ,02/11/2026,14:54,8,Energetic,Walking
+18,"New York, I Love You but You're Bringing Me Down",LCD Soundsystem,02/11/2026,16:38,9,Sad,Travelling
+19,Zero,The Smashing Pumpkins,02/11/2026,16:59,8,Energetic,Travelling
+20,Suddenly I See ,KT Tunstall,02/11/2026,20:36,8,Energetic,Showering
+21,Bulletproof,La Roux,02/11/2026,20:40,9,Energetic,Showering
+22,"Dance, Dance",Fallout Boy,02/11/2026,20:44,6,Tired,Showering
+23,Lying Has To Stop,Soft Hair,03/11/2026,07:32,7,Tired,Brushing teeth
+24,Now That You're Gone,The Raconteurs,03/11/2026,09:05,8,Anxious,Travelling
+25,She's Not Gone Yet but She's Leaving,The Fratellis,03/11/2026,09:09,8,Anxious,Travelling
+26,Disappointed,Death Grips,03/11/2026,11:52,9,Energetic,Walking
+27,Drown,The Smashing Pumpkins,03/11/2026,11:59,8,Neutral,Walking
+28,Rocket,The Smashing Pumpkins,03/11/2026,12:04,9,Energetic,Walking
+29,La Yugular,Rosalía ,04/12/2026,08:15,8,Neutral,Travelling
+30,Aunque Es De Noche,Rosalía ,04/12/2026,08:19,7,Energetic,Travelling
+31,Who's Ready For Tomorrow,"RAT BOY, IBDY",04/12/2026,08:24,8,Energetic,Travelling
+32,"Surprise Me, I'm Surprised Today","Nina Kraviz, Bara Nova",04/12/2026,11:05,6,Energetic,Studying
+33,True Love Leaves No Traces,Leonard Cohen,04/12/2026,11:42,7,Sad,Studying
+34,Iodine,Leonard Cohen,04/12/2026,11:47,9,Sad,Studying
+35,Paper Thin Hotel,Leonard Cohen,04/12/2026,11:53,7,Sad,Studying
+36,Memories,Leonard Cohen,04/12/2026,11:59,5,Sad,Studying
+37,I Left a Woman Waiting,Leonard Cohen,04/12/2026,12:02,6,Sad,Studying
+38,Don't Go Home With Your Hard-On,Leonard Cohen,04/12/2026,12:08,8,Energetic,Studying
+39,Fingerprints,Leonard Cohen,04/12/2026,12:11,5,Neutral,Studying
+40,Death of a Ladies' Man,Leonard Cohen,04/12/2026,12:20,9,Sad,Studying
+41,"Hey, That's No Way to Say Goodbye",Leonard Cohen,04/12/2026,12:23,8,Sad,Studying
+42,I'm Your Man,Leonard Cohen,04/12/2026,12:28,8,Happy,Studying
+43,Suzanne,Leonard Cohen,04/12/2026,12:32,8,Sad,Studying
+44,Dance Me to the End of Love,Leonard Cohen,04/12/2026,12:37,8,Nostalgic,Studying
+45,"So Long, Marianne",Leonard Cohen,04/12/2026,12:43,9,Sad,Studying
+46,You Want It Darker,Leonard Cohen,04/12/2026,12:48,4,Neutral,Studying
+47,Famous Blue Raincoat,Leonard Cohen,04/12/2026,12:53,6,Sad,Studying
+48,Death of a Ladies' Man,Leonard Cohen,04/12/2026,13:02,9,Sad,Studying
+49,I'm Your Man,Leonard Cohen,04/12/2026,14:29,9,Sad,Travelling
+50,Dance Me to the End of Love,Leonard Cohen,04/12/2026,14:39,9,Nostalgic,Travelling
+51,Dance Me to the End of Love,Leonard Cohen,04/12/2026,15:22,9,Nostalgic,Travelling
+52,Dance Me to the End of Love,Leonard Cohen,04/12/2026,16:34,9,Nostalgic,Relaxing
+53,Dance Me to the End of Love,Leonard Cohen,04/12/2026,16:43,9,Nostalgic,Relaxing
+54,"So Long, Marianne",Leonard Cohen,04/12/2026,16:49,8,Sad,Relaxing
+55,I'm Your Man,Leonard Cohen,04/12/2026,21:46,8,Neutral,Showering
+56,I'm Your Man,Leonard Cohen,04/12/2026,22:00,8,Neutral,Showering
+57,"Holland, 1945",Neutral Milk Hotel,05/12/2026,03:24,7,Relaxed,Relaxing
+58,Love Takes Miles,Cameron Winter,05/12/2026,19:08,8,Sad,Studying
+59,Au Pays du Cocaine,Geese,05/12/2026,19:18,8,Sad,Studying
+60,Cobra,Geese,05/12/2026,19:21,8,Sad,Studying
+61,Taxes,Geese,05/12/2026,19:24,7,Sad,Studying
+62,"So Long, Marianne",Leonard Cohen,05/12/2026,19:30,8,Sad,Studying
+63,Death of a Ladies' Man,Leonard Cohen,05/12/2026,21:39,7,Neutral,Studying
+64,vintage vuitton,earfzilla,05/12/2026,21:49,6,Happy,Showering
+65,Teddy Picker,Arctic Monkeys,05/12/2026,21:54,8,Happy,Showering
+66,She's Not Gone Yet but She's Leaving,The Fratellis,05/12/2026,21:58,8,Energetic,Showering
+67,Crying Lightning,Arctic Monkeys,05/12/2026,22:06,7,Energetic,Showering
+68,Too Much To Ask,Arctic Monkeys,05/12/2026,23:14,8,Neutral,Relaxing
+69,If You Lie Down With Me,Lana Del Rey,06/12/2026,11:57,8,Nostalgic,Studying
+70,If You Lie Down With Me,Lana Del Rey,06/12/2026,12:02,8,Sad,Studying 
+71,If You Lie Down With Me,Lana Del Rey,06/12/2026,15:06,8,Sad,Studying
+72,Tomorrow Never Came,Lana Del Rey,06/12/2026,15:48,8,Neutral,Travelling
+73,Thunder,Lana Del Rey,06/12/2026,19:31,9,Energetic,Showering
+74,Don't Speak,No Doubt,06/12/2026,19:41,8,Sad,Showering
+75,I'm Your Man,Leonard Cohen,06/12/2026,19:53,8,Neutral,Showering
+76,Suzanne,Leonard Cohen,06/12/2026,19:56,8,Sad,Relaxing
+77,"So Long, Marianne",Leonard Cohen,06/12/2026,22:17,8,Neutral,Relaxing
+78,Starting Over,LSD and the Search for God,07/12/2026,07:15,7,Tired,Brushing teeth
+79,Analyse,Thom Yorke,07/12/2026,07:28,7,Energetic,Travelling
+80,Reckoner,Radiohead,07/12/2026,07:33,7,Neutral,Travelling
+81,Weird Fishes / Arpeggi,Radiohead,07/12/2026,12:43,8,Happy,Studying
+82,A Wolf At the Door,Radiohead,07/12/2026,12:46,9,Energetic,Studying
+83,Bones,Radiohead,07/12/2026,12:50,7,Neutral,Studying
+84,Dangerous Animals,Arctic Monkeys,07/12/2026,12:54,7,Neutral,Studying
+85,Paranoid Android,Radiohead,07/12/2026,13:43,9,Energetic,Studying
+86,Fake Plastic Trees,Radiohead,07/12/2026,13:48,8,Neutral,Studying
+87,Everything in Its Right Place,Radiohead,07/12/2026,13:52,7,Sad,Studying
+88,My Iron Lung,Radiohead,07/12/2026,13:57,8,Sad,Studying
+89,Anyone Can Play Guitar,Radiohead,07/12/2026,14:01,7,Energetic,Studying
+90,High and Dry,Radiohead,07/12/2026,14:05,6,Sad,Studying
+91,True Love Waits,Radiohead,07/12/2026,14:10,7,Sad,Studying
+92,The Art of Driving,Black Box Recorder,07/12/2026,20:57,8,Neutral,Showering
+93,England Made Me,Black Box Recorder,07/12/2026,21:01,8,Tired,Showering
+94,The Facts of Life,Black Box Recorder,07/12/2026,21:12,7,Tired,Showering
+95,I Ran All the Way Home,Black Box Recorder,08/12/2026,08:01,8,Tired,Brushing teeth
+96,French Rock 'N' Roll,Black Box Recorder,08/12/2026,08:04,6,Tired,Brushing teeth
+97,The New Diana,Black Box Recorder,08/12/2026,08:07,8,Neutral,Brushing teeth
+98,Ignorant Piece of Shit,Carissa's Weird,08/12/2026,09:00,7,Neutral,Travelling
+99,Master of None,Beach House,08/12/2026,09:38,9,Neutral,Studying
+100,Lemon Glow,Beach House,08/12/2026,09:43,9,Neutral,Studying
