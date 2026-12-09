@@ -7,6 +7,9 @@ Vinyl[] vinyls = new Vinyl[vinylAmount];
 // stores the listening observations imported from the csv file
 Table listeningObservations;
 
+// stores the currently selected vinyl, default as null
+Vinyl selectedVinyl = null;
+
 void setup(){
   size(800,800);
   
@@ -65,6 +68,28 @@ void draw(){
   for (int i = 0; i < vinylAmount; i++){
     if (vinyls[i] != null){
       vinyls[i].draw();
+    }
+  }
+  // displays the selected vinyls details
+  if(selectedVinyl!=null){
+    selectedVinyl.displayDetails();
+  }
+}
+// for the selection and deselection of vinyls
+void mousePressed() {
+  // closes the info popup if vinyl is already selected
+  if (selectedVinyl!=null){
+    selectedVinyl = null;
+    return;
+  }
+  // searches for the vinyl clicked by user
+  for(int i = 0; i<vinyls.length;i++) {
+    if(vinyls[i] != null){
+      if(vinyls[i].isMouseIn()){
+        // stores a reference to the selected vinyl
+        selectedVinyl = vinyls[i];
+        return;
+      }
     }
   }
 }

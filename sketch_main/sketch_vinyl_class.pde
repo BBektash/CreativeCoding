@@ -1,7 +1,7 @@
 // represent the song listening observation as a class
 class Vinyl {
   // position and rotation fields
-  float x, y; // position x, y of vinyl
+  float x, y;
   float angle;
   float rotationSpeed;
   
@@ -76,10 +76,10 @@ class Vinyl {
       int units = 0;
       for(int i = 0; i<morse.length(); i++){
         if(morse.charAt(i) == '.'){
-          // one unit for the dot and for spacing
+          // one unit for the dot and one for spacing
           units += 2;
         } else if(morse.charAt(i) == '-'){
-          // three units for dash and spacing
+          // three units for dash and one for spacing
           units += 4;
         } else {
           // adds spacing between encoded characters
@@ -105,6 +105,10 @@ class Vinyl {
       }
       return color(0,0,0);
     }
+    boolean isMouseIn(){
+      // checks if the mouse is within the radius of the vinyl
+      return (dist(mouseX, mouseY, x, y)<=35);
+    }
     // draws a morse code sequence as arcs around the circular groove
     void drawMorseGroove(String morse, float diameter) {
       int units = countMorseUnits(morse);
@@ -128,14 +132,36 @@ class Vinyl {
         }
       }
     }
-    // draws the vinyl representing a listening observation
-    void draw() {
-      // saves the co-ordinate system and rotates around the centre of that vinyl
+    // displays the observation info and enlarged vinyl
+    void displayDetails(){
+      fill(255);
+      stroke(0);
+      strokeWeight(1);
+      rect(100, 150, 600, 500);
+      fill(0);
+      textSize(24);
+      text(song, 130, 200);
+      textSize(16);
+      text(artist, 130, 230);
+      text("Observation: "+ instantId, 130, 290);
+      text("Date: " + date, 130, 330);
+      text("Time: " + time, 130, 360);
+      text("Rating: " + rating+ "/10", 130, 410);
+      text("Emotion: " + emotionalResponse, 130, 450);
+      text("Activity: " + activity, 130, 490);
+      // positions, scales and rotates the enlarged vinyl
       pushMatrix();
-      translate(x,y);
+      translate(530, 430);
+      scale(4);
       rotate(angle);
-      
-      // draws the vinyl and its grooves
+      drawRecord();
+      popMatrix();
+      fill(100);
+      textSize(14);
+      text("Click anywhere to close", 130, 620);
+    }
+    // draws the appearance of the vinyl, independant of its position and rotation
+    void drawRecord(){
       fill(80);
       stroke(0);
       strokeWeight(1);
@@ -155,6 +181,15 @@ class Vinyl {
       strokeCap(SQUARE);
       drawMorseGroove(songMorse, 55);
       drawMorseGroove(artistMorse, 40);
+    }
+    // draws the vinyl representing a listening observation
+    void draw() {
+      // saves the co-ordinate system and rotates around the centre of that vinyl
+      pushMatrix();
+      translate(x,y);
+      rotate(angle);
+      
+      drawRecord();
       // resets the co-ordinate system
       popMatrix();
       // increases the rotation angle for the next frame
